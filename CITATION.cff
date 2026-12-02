@@ -5,6 +5,9 @@ type: software
 authors:
   - name: "Jiang1201-wu"
 repository-code: "https://github.com/Jiang1201-wu/tomato-harvesting-pipeline"
+identifiers:
+  - type: url
+    value: "https://github.com/Jiang1201-wu/tomato-harvesting-pipeline/releases/tag/v1.0.0"
 license: AGPL-3.0-only
 version: 1.0.0
 date-released: "2026-12-02"
