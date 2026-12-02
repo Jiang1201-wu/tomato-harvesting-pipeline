@@ -1,0 +1,4 @@
+﻿comparison,mean_diff_mm,ci95_low,ci95_high,n_pairs,n_targets
+adaptive_minus_fixed_5mm,-0.1109,-0.2605,0.0322,148,8
+adaptive_minus_fixed_3mm,-0.1620,-0.2929,-0.0420,148,8
+adaptive_minus_periodic_19,-0.0605,-0.1151,-0.0056,148,8

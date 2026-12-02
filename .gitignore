@@ -1,0 +1,24 @@
+# Local data and large artifacts (not part of the release)
+data/
+runs/
+__pycache__/
+*.pyc
+*.pyo
+.screenshots/
+ieee-skills-main/
+Users/
+*.zip
+*.docx
+
+# Large intermediate outputs that can be regenerated
+results/vision_comparison/
+results/yolo_train/
+results/yolo_eval/
+results/yolo_predict/
+results/yolo_predict_v2/
+results/figures/
+results/figures_3d/
+results/figures_wide_bak/
+
+# Keep the paper figures
+!results/figures_ieee/

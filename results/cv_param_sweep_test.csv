@@ -1,0 +1,4 @@
+﻿config,stage,h_hi1,h_lo2,s_min,v_min,min_area,min_circularity,min_aspect,max_aspect,precision,recall,f1,hits,detections,gt
+best_f1,C_cross,20,160,80,60,800,0.3,0.6,1.5,0.1770,0.1288,0.1491,257,1452,1996
+best_recall,C_cross,20,160,80,60,800,0.3,0.6,1.5,0.1770,0.1288,0.1491,257,1452,1996
+default,default,10,170,100,100,500,0.6,0.7,1.4,0.1852,0.0150,0.0278,30,162,1996

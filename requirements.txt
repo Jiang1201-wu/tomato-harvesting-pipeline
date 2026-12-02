@@ -1,0 +1,8 @@
+# Core dependencies (tested with Python 3.10.22 on Windows)
+numpy==2.2.6
+opencv-python==5.0.0.93
+matplotlib==3.10.9
+pillow==12.3.0
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.183

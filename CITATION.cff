@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the accompanying results, please cite the paper and this repository."
+title: "Event-Triggered Replanning under Visual Uncertainty for a Tomato Harvesting Pipeline with YOLO11n and RRT"
+type: software
+authors:
+  - name: "Jiang1201-wu"
+repository-code: "https://github.com/Jiang1201-wu/tomato-harvesting-pipeline"
+license: AGPL-3.0-only
+version: 1.0.0
+date-released: "2026-12-02"
+keywords:
+  - tomato harvesting
+  - YOLO11n
+  - RRT
+  - event-triggered replanning
+  - agricultural robotics
+abstract: >-
+  Code and result files for a tomato-harvesting pipeline that couples YOLO11n
+  detection, field-of-view coordinate mapping, and RRT/RRT* planning with an
+  event-triggered replanning rule based on a distance-adaptive deadband.

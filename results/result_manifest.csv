@@ -1,0 +1,45 @@
+artifact,script,paper_item,description
+results/laboro_eval_metrics.csv,code/evaluate_yolo_laboro.py,Section III-B,Per-class and overall AP/precision/recall on the 161-image test split
+results/yolo_seed_variance.csv,code/evaluate_yolo_seeds.py,Section III-B,Test metrics for the three fine-tuning seeds
+results/pr_arrays.csv,code/export_pr_arrays.py,Fig. 1,Precision-recall arrays for the three maturity classes
+results/pr_arrays.npz,code/export_pr_arrays.py,Fig. 1,Compressed precision-recall arrays
+results/yolo_confusion_matrix.csv,code/plot_confusion_matrix.py,Section III-B,Confusion matrix at confidence 0.25 and IoU 0.40
+results/cv_640_timing.csv,code/measure_cv_640.py,Section III-C,Per-image OpenCV timing at 640 x 640
+results/vision_comparison_stats.csv,code/compare_yolo_vs_cv.py,Section III-C,YOLO vs OpenCV counts precision recall and miss attribution
+results/cv_param_sweep_val.csv,code/cv_param_sweep.py,Section III-C,169-configuration baseline sweep on the 65-image validation split
+results/cv_param_sweep_test.csv,code/cv_param_sweep_finalize.py,Section III-C,Tuned and default baseline evaluated on the test split
+results/rrt_500_runs.csv,code/rrt_with_vision.py,Section III-D and Fig. 2,500 RRT attempts with success path length and timing
+results/rrt_time_boxplot.png,code/plot_distribution.py,Fig. 2,Planning-time distribution with a broken axis
+results/rrt_time_histogram.png,code/plot_distribution.py,Section III-D,Planning-time histogram
+results/rrt_vs_rrt_star_dense50.png,code/rrt_vs_rrt_star.py,Section III-E,Single-map RRT vs RRT* comparison
+results/rrt_star_map_set_runs.csv,code/rrt_star_map_set.py,Section III-E,Per-run records for the 12-map benchmark
+results/rrt_star_map_set_maps.csv,code/rrt_star_map_set.py,Section III-E,Per-map summary of the 12-map benchmark
+results/rrt_star_map_set_summary.csv,code/rrt_star_map_set.py,Section III-E,Pooled and per-density summary with bootstrap CI
+results/informed_repeats.csv,code/informed_rrt_star.py,Section III-E,Informed-RRT* full-budget repeats
+results/informed_summary.csv,code/informed_rrt_star.py,Section III-E,Informed-RRT* summary
+results/anytime_trials.csv,code/anytime_informed_rrt.py,Section III-E,Anytime threshold trials
+results/anytime_summary.csv,code/anytime_informed_rrt.py,Section III-E,Anytime median time and success rate per threshold
+results/anytime_paired_summary.csv,code/anytime_informed_rrt.py,Section III-E,Paired comparison on common seeds
+results/deadband_sweep.csv,code/deadband_periodic_experiments.py,Table I,Fixed-deadband sweep at 15 mm noise
+results/deadband_trials.csv,code/deadband_periodic_experiments.py,Table I,Per-trial deadband records
+results/periodic_baseline.csv,code/deadband_periodic_experiments.py,Table I,Open-loop periodic and event-triggered baselines
+results/adaptive_trigger_sweep.csv,code/adaptive_trigger_experiments.py,Section III-F,Adaptive deadband parameter sweep
+results/adaptive_trigger_trials.csv,code/adaptive_trigger_experiments.py,Section III-F,Adaptive trigger per-trial records
+results/adaptive_validation.csv,code/adaptive_validation.py,Section III-F,Held-out validation of the adaptive rule
+results/estimator_ablation.csv,code/estimator_ablation.py,Section III-F,Estimator and averaging ablation
+results/cluster_bootstrap.csv,code/cluster_bootstrap.py,Section III-F,Target-clustered bootstrap confidence intervals
+results/cl_sim_trials.csv,code/visual_servo_closed_loop.py,Fig. 3,Closed-loop per-trial records
+results/cl_sim_summary.csv,code/visual_servo_closed_loop.py,Fig. 3,Closed-loop error and corrections per noise level
+results/mt_sim_trials.csv,code/multi_target_harvest.py,Section III-G,Multi-target ordering per-scene records
+results/mt_sim_summary.csv,code/multi_target_harvest.py,Section III-G,Multi-target ordering summary
+results/scan_order_baseline.csv,code/scan_order_baseline.py,Section III-G,Left-to-right scan-order baseline
+results/two_opt_trials.csv,code/two_opt_sequence.py,Section III-G,2-opt per-scene records
+results/two_opt_summary.csv,code/two_opt_sequence.py,Section III-G,2-opt summary
+results/two_opt_breakdown_summary.csv,code/two_opt_breakdown.py,Section III-G,2-opt improvement breakdown
+results/cl_sim_3d_summary.csv,code/rrt_3d_pseudo.py,Table II,Pseudo-3D open-loop vs event-triggered summary
+results/cl_sim_3d_trials.csv,code/rrt_3d_pseudo.py,Table II,Pseudo-3D per-trial records
+results/cl_sim_3d_summary_z150_450.csv,code/m6_blocked_3d.py,Section III-H,Blocked-height pseudo-3D summary for z in 150-450 mm
+results/cl_sim_3d_summary_z400_500.csv,code/m6_blocked_3d.py,Section III-H,Blocked-height pseudo-3D summary for z in 400-500 mm
+results/visual_jitter_trials.csv,code/visual_jitter_calibration.py,Section III-F,Per-frame detection jitter in pixels
+results/visual_jitter_summary.csv,code/visual_jitter_calibration.py,Section III-F,Jitter summary in pixels and millimetres
+results/citation_support_table.csv,manual audit,References,Per-reference claim support and verification status
