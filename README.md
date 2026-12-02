@@ -112,8 +112,13 @@ script and the paper element it supports.
 
 ## Citation
 
-If you use this repository, please cite the paper and the archived release.
-The DOI will be added here once the Zenodo record is created.
+If you use this repository, please cite the paper and the archived release:
+
+- Repository: https://github.com/Jiang1201-wu/tomato-harvesting-pipeline
+- Release: https://github.com/Jiang1201-wu/tomato-harvesting-pipeline/releases/tag/v1.0.0
+- Commit: `cd6bfbe`
+
+No DOI is assigned; the release tag and commit hash identify the exact snapshot.
 
 ```bibtex
 @article{tomato_replanning_2026,
@@ -121,6 +126,7 @@ The DOI will be added here once the Zenodo record is created.
              Harvesting Pipeline with YOLO11n and RRT},
   author  = {Anonymous},
   year    = {2026},
-  note    = {Code: https://github.com/Jiang1201-wu/tomato-harvesting-pipeline}
+  note    = {Code: https://github.com/Jiang1201-wu/tomato-harvesting-pipeline,
+             tag v1.0.0, commit cd6bfbe}
 }
 ```
